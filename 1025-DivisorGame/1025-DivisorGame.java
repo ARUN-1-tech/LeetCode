@@ -1,4 +1,4 @@
-// Last updated: 12/11/2026, 10:09:58 AM
+// Last updated: 12/11/2026, 10:12:51 AM
 1class Solution {
 2    public boolean divisorGame(int n) {
 3        // for(int x=1;x<n;x++){
@@ -13,6 +13,5 @@
 12        n=n-1;
 13        if(n%2==1) return true;
 14        else return false;
-15
-16    }
-17}
+15    }
+16}
